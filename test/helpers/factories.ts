@@ -1,4 +1,15 @@
-import type { Shift } from '../../src/domain/types.ts'
+import type { Employee, Shift } from '../../src/domain/types.ts'
+
+// A valid employee with the 'care' skill and a 40h contract. Tests override only what they test.
+export function makeEmployee(overrides: Partial<Employee> = {}): Employee {
+    return {
+        id: 'e1',
+        name: 'Anna',
+        contractHoursPerWeek: 40,
+        skills: ['care'],
+        ...overrides,
+    }
+}
 
 // Tests write times as ISO strings with an offset; the factory turns them into Dates.
 type ShiftOverrides = Partial<Omit<Shift, 'start' | 'end'>> & { start?: string; end?: string }
