@@ -1,0 +1,19 @@
+package-lock.json
+  s_8a2863b94153df::t_4e012736aa97f4 2-1405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b6ebffadfe7a1b21adb0a1526f109d129b1c351a",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
