@@ -1,0 +1,33 @@
+.env.example
+  s_8a2863b94153df::t_016209836b1fd9 1-3
+biome.json
+  s_8a2863b94153df::t_4b7c755549de03 1-19,22-31
+  s_8a2863b94153df::t_e5c5fce6c0dfbe 20-21
+package.json
+  s_8a2863b94153df::t_4acf4421e1dff5 14-25
+  s_8a2863b94153df::t_1c0f924a90861b 1-13,26-27
+.gitignore
+  s_8a2863b94153df::t_93835169e4aba2 1-4
+.nvmrc
+  s_8a2863b94153df::t_5ccb155a950ea2 1
+tsconfig.json
+  s_8a2863b94153df::t_9ec58dfced595b 1-18
+package-lock.json
+  s_8a2863b94153df::t_859fd37b8ef80e 1-1408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c5ef69f89cceb4c3945411f65c9e402f9398d0d7",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
