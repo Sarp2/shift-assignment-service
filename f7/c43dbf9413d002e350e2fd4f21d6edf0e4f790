@@ -1,0 +1,24 @@
+src/db/shifts.ts
+  s_8a2863b94153df::t_246493ee71e6bf 1-65
+src/db/employees.ts
+  s_8a2863b94153df::t_24009ebba5a02a 1-27,31-40
+  s_8a2863b94153df::t_e01fd72195a8f8 28-30
+src/db/pool.ts
+  s_8a2863b94153df::t_849d9f4fa3e3d8 6-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f7c43dbf9413d002e350e2fd4f21d6edf0e4f790",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
