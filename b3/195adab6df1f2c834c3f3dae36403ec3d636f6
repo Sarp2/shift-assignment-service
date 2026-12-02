@@ -1,0 +1,32 @@
+scripts/seed.ts
+  s_8a2863b94153df::t_af2cda04b5d23e 1-52
+scripts/migrate.ts
+  s_8a2863b94153df::t_26b81ee8b52d5b 1-24
+sql/schema.sql
+  s_8a2863b94153df::t_935a8d5c747d19 1-21
+src/db/pool.ts
+  s_8a2863b94153df::t_a53a8007f437f0 1-28
+src/config.ts
+  s_8a2863b94153df::t_f4cb3378981ac5 1-8
+package.json
+  s_8a2863b94153df::t_e1614aa68b1165 15-19
+sql/seed.json
+  s_8a2863b94153df::t_81b23c1d005b7c 1-2,9-57
+  s_8a2863b94153df::t_e7364970e51ef0 3-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b3195adab6df1f2c834c3f3dae36403ec3d636f6",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
