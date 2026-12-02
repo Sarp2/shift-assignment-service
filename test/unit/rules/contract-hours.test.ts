@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
-import { assignedHoursInWeekOf, contractHoursRule } from '../../../src/rules/contract-hours.ts'
+import {
+    assignedHoursInWeekOf,
+    contractHoursRule,
+    remainingHoursInWeekOf,
+} from '../../../src/rules/contract-hours.ts'
 import { makeEmployee, makeShift } from '../../helpers/factories.ts'
 
 // 8h shifts in ISO week 2026-W45 (Mon 2 Nov – Sun 8 Nov).
@@ -132,5 +136,36 @@ describe('assignedHoursInWeekOf', () => {
         ])
 
         assert.equal(hours, 1)
+    })
+})
+
+describe('remainingHoursInWeekOf', () => {
+    it('returns the full contract when nothing is assigned that week', () => {
+        const employee = makeEmployee({ contractHoursPerWeek: 24 })
+
+        assert.equal(remainingHoursInWeekOf(employee, wednesday, [nextMonday]), 24)
+    })
+
+    it('subtracts the hours already assigned that week', () => {
+        const employee = makeEmployee({ contractHoursPerWeek: 24 })
+
+        assert.equal(remainingHoursInWeekOf(employee, wednesday, [tuesday]), 16)
+    })
+
+    it('does not subtract the shift being checked', () => {
+        const employee = makeEmployee({ contractHoursPerWeek: 8 })
+
+        assert.equal(remainingHoursInWeekOf(employee, wednesday, []), 8)
+    })
+
+    it('keeps decimals exact', () => {
+        // 7h20m assigned on a 24h contract leaves 16h40m = 16.67h.
+        const employee = makeEmployee({ contractHoursPerWeek: 24 })
+        const shift = makeShift({
+            start: '2026-11-03T07:00:00+01:00',
+            end: '2026-11-03T14:20:00+01:00',
+        })
+
+        assert.equal(remainingHoursInWeekOf(employee, wednesday, [shift]), 16.67)
     })
 })
