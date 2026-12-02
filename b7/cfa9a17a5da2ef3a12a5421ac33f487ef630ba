@@ -1,0 +1,24 @@
+package.json
+  s_8a2863b94153df::t_cdbbcbf1939c5f 22-24
+test/helpers/db.ts
+  s_8a2863b94153df::t_41fb37cc13d79a 1-24
+test/integration/assign.test.ts
+  s_8a2863b94153df::t_9c3c73d6042126 65-68
+  s_8a2863b94153df::t_8e9621dfc4464b 1-64,69-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b7cfa9a17a5da2ef3a12a5421ac33f487ef630ba",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
