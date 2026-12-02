@@ -1,0 +1,21 @@
+src/domain/errors.ts
+  s_8a2863b94153df::t_27cf747381c940 1-31
+src/service/assign-shift.ts
+  s_8a2863b94153df::t_b0ae1442869bd6 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "565f922e654f568477f32db1571edac81e9ed718",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
