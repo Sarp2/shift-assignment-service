@@ -1,0 +1,25 @@
+test/helpers/factories.ts
+  s_8a2863b94153df::t_8bde9d7301eac5 1-20
+  s_8a2863b94153df::t_f461093489da35 21-23
+package.json
+  s_8a2863b94153df::t_f9e8174f60f095 19-21
+test/unit/rules/week.test.ts
+  s_8a2863b94153df::t_913169c49aa990 1-64
+  s_8a2863b94153df::t_1bef517449696c 65-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a38e4facd5a78944432552bb596b4c217a88cb39",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
