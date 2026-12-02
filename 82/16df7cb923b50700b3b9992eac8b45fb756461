@@ -1,0 +1,21 @@
+test/helpers/factories.ts
+  s_8a2863b94153df::t_950c66949b6482 1-12
+test/unit/rules/skill.test.ts
+  s_8a2863b94153df::t_442ad48bb9463a 1-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8216df7cb923b50700b3b9992eac8b45fb756461",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
