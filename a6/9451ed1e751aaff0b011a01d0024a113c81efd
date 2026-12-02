@@ -1,0 +1,20 @@
+src/rules/index.ts
+  s_8a2863b94153df::t_0fb341898cd8ab 1-10,12-14
+  s_8a2863b94153df::t_4e8c054ef660e8 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a69451ed1e751aaff0b011a01d0024a113c81efd",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
