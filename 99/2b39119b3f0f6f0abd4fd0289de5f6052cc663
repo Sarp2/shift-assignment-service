@@ -1,0 +1,21 @@
+src/rules/format.ts
+  s_8a2863b94153df::t_e4f9e913373232 1-18
+src/rules/overlap.ts
+  s_8a2863b94153df::t_171f73c114dec0 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "992b39119b3f0f6f0abd4fd0289de5f6052cc663",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
