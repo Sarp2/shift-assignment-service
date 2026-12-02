@@ -3,6 +3,9 @@ import pg from 'pg'
 export type Pool = pg.Pool
 export type DbClient = pg.PoolClient
 
+// Queries accept either: the pool for one-off reads, or a client inside a transaction.
+export type Db = Pool | DbClient
+
 export function createPool(connectionString: string): Pool {
     return new pg.Pool({ connectionString })
 }
