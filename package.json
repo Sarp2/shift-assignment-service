@@ -1,0 +1,27 @@
+{
+    "name": "shift-assignment-service",
+    "version": "0.1.0",
+    "description": "Decides whether an employee may be assigned to a shift, and who is eligible for an open shift.",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "typecheck": "tsc",
+        "lint": "biome check .",
+        "format": "biome check --write ."
+    },
+    "dependencies": {
+        "fastify": "^5.12.8",
+        "luxon": "^3.7.2",
+        "pg": "^8.23.1"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.6.9",
+        "@types/luxon": "^3.7.6",
+        "@types/node": "^24.19.4",
+        "@types/pg": "^8.23.1",
+        "typescript": "^7.0.2"
+    }
+}
