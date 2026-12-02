@@ -1,0 +1,19 @@
+src/rules/week.ts
+  s_8a2863b94153df::t_67bdfa1fae042a 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a50ff76607fcdfefd3af89749e06ed72f5fe2bb",
+  "prompts": {},
+  "sessions": {
+    "s_8a2863b94153df": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "21eb1278-2687-4528-837d-f6c568ed9a8e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
