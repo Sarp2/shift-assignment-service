@@ -1,4 +1,4 @@
-import type { Shift } from '../domain/types.ts'
+import type { Employee, Shift } from '../domain/types.ts'
 import type { Rule } from './rule.ts'
 import { isoWeekKey, shiftHours } from './week.ts'
 
@@ -22,9 +22,19 @@ function assignedMinutesInWeekOf(shift: Shift, assignedShifts: Shift[]): number 
         .reduce((total, other) => total + minutesOf(other), 0)
 }
 
-// Exported because eligible-employees uses it to compute remaining hours.
 export function assignedHoursInWeekOf(shift: Shift, assignedShifts: Shift[]): number {
     return toHours(assignedMinutesInWeekOf(shift, assignedShifts))
+}
+
+// Contract hours left in the shift's week, before assigning it. Used by eligible-employees.
+// Computed in minutes too, so 24h − 16.33h is 7.67h, not 7.670000000000002h.
+export function remainingHoursInWeekOf(
+    employee: Employee,
+    shift: Shift,
+    assignedShifts: Shift[],
+): number {
+    const contractMinutes = employee.contractHoursPerWeek * 60
+    return toHours(contractMinutes - assignedMinutesInWeekOf(shift, assignedShifts))
 }
 
 // CONTRACT_HOURS: the week total after this assignment does not exceed the contract.
